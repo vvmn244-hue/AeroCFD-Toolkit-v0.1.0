@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aerocfd-toolkit"
+version = "0.1.0"
+description = "Airfoil geometry, compressible flow and force-history analysis for CFD studies"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["aerodynamics", "naca", "cfd", "gas-dynamics"]
+dependencies = []
+
+[project.scripts]
+aerocfd = "aerocfd.cli:main"
+
+[tool.setuptools]
+packages = ["aerocfd"]
